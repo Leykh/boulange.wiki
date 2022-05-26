@@ -11,7 +11,7 @@ La page d'administrateur se présente ainsi, avec une liste des ordinateurs, et 
 ![image](https://user-images.githubusercontent.com/80408227/170583117-cb09a7e2-e12e-48d7-85db-9915d07d4c3d.png)
 
 ## 1 - Afficher / Lire
-En cliquant sur le bouton "Lire", on affiche le détail de l'ordinateur avec : 
+En cliquant sur le bouton "Lire", on affiche le détail de l'ordinateur sur une page avec : 
 1. Sa désignation, en titre
 1. L'image de l'ordinateur à gauche
 1. "Prix" avec son prix
@@ -20,3 +20,19 @@ En cliquant sur le bouton "Lire", on affiche le détail de l'ordinateur avec :
 1. "Memoire vive" avec sa mémoire vive
 
 ![image](https://user-images.githubusercontent.com/80408227/170583975-055f4ba8-7739-41d2-a189-9de0bd856531.png)
+
+## Mettre à jour / Modifier
+En cliquant sur le bouton "Modifier", on affiche un formulaire, contenant les informations de l'ordinateur en question. Une fois les champs modifier, on clique sur le bouton "modifier" pour que les informations soient changés dans la base de donnée.
+
+![image](https://user-images.githubusercontent.com/80408227/170585072-f29f3c16-17fa-4a8b-9d95-d4d9d0718b98.png)
+
+
+### Contenu du formulaire :
+1. Dénomination
+1. Prix
+1. Processeur
+1. Ecran
+1. Memoire vive
+1. Bouton "modifier"
+
+![image](https://user-images.githubusercontent.com/80408227/170585288-d956eb0f-d842-4bed-bb79-d021bfa402ac.png)

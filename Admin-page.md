@@ -40,3 +40,14 @@ En cliquant sur le bouton "Modifier", on affiche un formulaire, contenant les in
 ## 3 - Supprimer un ordinateur
 
 En cliquant sur le bouton "supprimer", on supprime tous simple l'ordinateur de la base de donnée
+
+# Ajout d'un panneau Administrateur
+
+Il est principalement utilisé dans la mise en place et l'[initialisation du projet](https://github.com/Leykh/boulange/wiki/Setup), mais permet de : 
+
+1. Créer la table "ordi" dans la base de donnée boulange
+1. Remplir la table "ordi" d'un set d'ordinateur, enregistré dans le fichier "init"
+1. Supprimer le contenu de la table ordi
+1. Supprimer la table ordi de la base de donnée boulange
+
+![image](https://user-images.githubusercontent.com/80408227/170588920-b090e458-1a5c-45ee-a574-1fabb5563f0b.png)

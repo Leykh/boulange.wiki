@@ -36,3 +36,7 @@ En cliquant sur le bouton "Modifier", on affiche un formulaire, contenant les in
 1. Bouton "modifier"
 
 ![image](https://user-images.githubusercontent.com/80408227/170585288-d956eb0f-d842-4bed-bb79-d021bfa402ac.png)
+
+## 3 - Supprimer un ordinateur
+
+En cliquant sur le bouton "supprimer", on supprime tous simple l'ordinateur de la base de donnée

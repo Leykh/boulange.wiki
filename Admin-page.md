@@ -21,13 +21,13 @@ En cliquant sur le bouton "Lire", on affiche le détail de l'ordinateur sur une 
 
 ![image](https://user-images.githubusercontent.com/80408227/170583975-055f4ba8-7739-41d2-a189-9de0bd856531.png)
 
-## Mettre à jour / Modifier
+## 2 - Mettre à jour / Modifier
 En cliquant sur le bouton "Modifier", on affiche un formulaire, contenant les informations de l'ordinateur en question. Une fois les champs modifier, on clique sur le bouton "modifier" pour que les informations soient changés dans la base de donnée.
 
 ![image](https://user-images.githubusercontent.com/80408227/170585072-f29f3c16-17fa-4a8b-9d95-d4d9d0718b98.png)
 
 
-### Contenu du formulaire :
+**Contenu du formulaire :**
 1. Dénomination
 1. Prix
 1. Processeur

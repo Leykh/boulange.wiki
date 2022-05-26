@@ -17,3 +17,10 @@ Cliquer sur "commande" dans le menu pour voir la liste des ordinateurs du panier
 ## Supprimer/Payer la commande
 
 Cliquer sur supprimer/payer la commande effacera le contenu du panier de commande, et nous ramènera au catalogue
+
+## Panier vide
+
+Lorsque le panier vide, on affiche qu'aucun ordinateur n'a été précédemment sélectionner. Le texte "Pas d'article dans le panier" renvoi vers le catalogue.
+
+![image](https://user-images.githubusercontent.com/80408227/170593354-e9c9ec69-758a-48af-a734-67e1113a846a.png)
+

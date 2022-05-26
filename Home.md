@@ -20,3 +20,6 @@ Le projet est réalisé en php, avec comme architecture logiciel le modèle [MVC
 * PHPMyadmin
 * PHP
 * HTML
+
+## Setup
+Pour mettre en place le projet, suivre ce [guide](https://github.com/Leykh/boulange/wiki/Setup)

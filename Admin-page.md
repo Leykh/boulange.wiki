@@ -7,7 +7,7 @@ Texte cliquable "créer ordinateur" dans le menu, qui nous affichera la page en 
 
 ### Formulaire
 
-* Pour faciliter la saisie du nouvel ordinateur, en plus d'une nouvelle page dans le menu une présentation de type formulaire sera de mise, avec comme champ : 
+Pour faciliter la saisie du nouvel ordinateur, en plus d'une nouvelle page dans le menu une présentation de type formulaire sera de mise, avec comme champ : 
 1. La dénomination
 1. Le prix
 1. Le processeur

@@ -20,7 +20,7 @@
 * Taper "git clone https://github.com/Leykh/boulange"
 ![image](https://user-images.githubusercontent.com/80408227/170572713-e5f8f275-2a96-4124-a9e9-c51a323e45e4.png)
 
-### Dernière étape : lancer l'application
+### Dernière étape : créer et remplir la table
 * dans le panneau de contrôle de xampp, cliquer cette fois sur le bouton "admin" à côté de "Apache"
 ![image](https://user-images.githubusercontent.com/80408227/170574719-baf10d47-324f-4ea7-9692-fce345fc7d83.png)
 * puis dans l'index Apache, cliquer sur le dossier boulange

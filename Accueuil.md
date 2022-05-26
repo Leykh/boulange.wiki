@@ -12,3 +12,7 @@ Boulange est un projet d'application web qui doit permettre aux administrateurs 
 ## Les outils utilisés pour ce projet
 * Github, que j'ai utilisé pour la gestion de version, ainsi que pour son board de suivi de projet
 * La méthode Agile Skrum
+
+## Conception générale du projet
+* Le projet est réalisé en php, avec comme architecture logiciel le modèle MVC. Le html est utilisé pour la présentation des pages
+* PHPMyadmin est utilisé pour la base de donnée

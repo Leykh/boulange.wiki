@@ -6,7 +6,7 @@ Boulange est un projet d'application web qui doit permettre aux administrateurs 
 ## Boulange est une application web qui doit permettre de :
 * [Afficher tous les ordinateurs proposés](https://github.com/Leykh/boulange/wiki/Afficher-ordinateurs)
 * [Créer](https://github.com/Leykh/boulange/wiki/Cr%C3%A9er-ordinateur), [afficher, mettre à jour et supprimer un ordinateur](https://github.com/Leykh/boulange/wiki/Admin-page)
-* Commander des ordinateurs
+* [Commander des ordinateurs](https://github.com/Leykh/boulange/wiki/Commande)
 * Afficher des actualités « à la une »
 
 ## Les outils utilisés pour ce projet

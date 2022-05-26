@@ -1,11 +1,10 @@
-# Créer, afficher, mettre à jour et supprimer un ordinateur
-
-## Créer un ordinateur
+# Créer un ordinateur
 
 Texte cliquable "créer ordinateur" dans le menu, qui nous affichera la page en question:
+
 ![image](https://user-images.githubusercontent.com/80408227/170581255-467b4d2c-29ac-4d42-8a22-d9caaa1dd5d2.png)
 
-### Formulaire
+## Formulaire
 
 Pour faciliter la saisie du nouvel ordinateur, en plus d'une nouvelle page dans le menu une présentation de type formulaire sera de mise, avec comme champ : 
 1. La dénomination

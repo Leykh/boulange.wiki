@@ -14,7 +14,7 @@ Boulange est un projet d'application web qui doit permettre aux administrateurs 
 * La méthode Agile Scrum
 
 ## Conception générale du projet
-Le projet est réalisé en php, avec comme architecture logiciel le modèle MVC, le html est utilisé pour la présentation des pages. La base de donnée quant à elle est géré via PHPMyadmin
+Le projet est réalisé en php, avec comme architecture logiciel le modèle [MVC](https://github.com/Leykh/boulange/wiki/MVC), le html est utilisé pour la présentation des pages. La base de donnée quant à elle est géré via PHPMyadmin
 
 ## Stack technique
 * PHPMyadmin

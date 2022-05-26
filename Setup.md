@@ -19,3 +19,14 @@
 * Se diriger dans le dossier C:\xampp\htdocs, avec la commande cd C:\xampp\htdocs
 * Taper "git clone https://github.com/Leykh/boulange"
 ![image](https://user-images.githubusercontent.com/80408227/170572713-e5f8f275-2a96-4124-a9e9-c51a323e45e4.png)
+
+### Dernière étape : lancer l'application
+* dans le panneau de contrôle de xampp, cliquer cette fois sur le bouton "admin" à côté de "Apache"
+![image](https://user-images.githubusercontent.com/80408227/170574719-baf10d47-324f-4ea7-9692-fce345fc7d83.png)
+* puis dans l'index Apache, cliquer sur le dossier boulange
+![image](https://user-images.githubusercontent.com/80408227/170574874-493239b1-820f-44fb-a0c6-3cd381b86022.png)
+* dans le menu de boulange : 
+1. sélectionner "Administration"
+1. créer table ordi
+1. remplir ordi
+![image](https://user-images.githubusercontent.com/80408227/170575539-140b0452-a851-47c8-9212-a0c0adcc5195.png)

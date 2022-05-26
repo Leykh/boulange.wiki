@@ -11,6 +11,7 @@ Dans le menu "[Catalogue](https://github.com/Leykh/boulange/wiki/Catalogue)", cl
 ## Voir son panier de commande
 
 Cliquer sur "commande" dans le menu pour voir la liste des ordinateurs du panier de commande : 
+
 ![image](https://user-images.githubusercontent.com/80408227/170587914-d5b0234b-8f1d-4a4b-b6c0-fdfd5cf690ea.png)
 
 ## Supprimer/Payer la commande

@@ -8,13 +8,15 @@ Dans le menu, un lien cliquable "Catalogue", qui affichera tous les ordinateurs 
 
 
 ### Affichage de la liste des ordinateurs en base, avec :
-* L'image de l'ordinateur
-* Son nom
-* Son prix
-* Son processeur
-* La taille de l'écran
-* Sa RAM
-* Et le lien vers le catalogue boulange
+1. L'image de l'ordinateur
+1. Son nom
+1. Son prix
+1. Son processeur
+1. La taille de l'écran
+1. Sa RAM
+1. Et le lien vers le catalogue boulange
+![image](https://user-images.githubusercontent.com/80408227/170577784-04cb6fd6-f2a0-445f-9807-45a80896257d.png)
 
 * ordinateurs bien présent dans la base de donnée :
+![image](https://user-images.githubusercontent.com/80408227/170578115-10493b8b-2a7d-4c1d-955b-ca7360bd8b6a.png)
 

@@ -1,8 +1,7 @@
 # Bienvenue sur le wiki du projet Boulange
 
 ## Description du projet Boulange: 
-Boulange est un projet d'apllication web, qui permet aux administrateurs la gestion de l'aplication,c 'est à dire, ajouer, suprimer ou modifier une liste d'ordinateurs.
-Les client quant à eux peuvent les commander en les ajoutant à un panier, afin de pouvoir les payer en validant leurs commandes.
+Boulange est un projet d'apllication web qui permet la gestion et la commande d'ordinateurs. Les administrateurs s'occupent de la gestion de l'application, c'est à dire, ajouter, supprimer ou modifier des ordinateurs. Les client quant à eux peuvent les commander en les ajoutant à un panier, afin de pouvoir les payer en validant leurs commandes.
 
 ## Boulange est une application web qui doit permettre de :
 * [Afficher tous les ordinateurs proposés](https://github.com/Leykh/boulange/wiki/Catalogue)

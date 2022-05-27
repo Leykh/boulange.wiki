@@ -4,7 +4,7 @@
 Boulange est un projet d'application web qui doit permettre aux administrateurs de l'application la possibilité de gérer, c'est à dire d'ajouter, supprimer ou modifier une liste d'ordinateurs. Les clients quant à eux peuvent les commander, c'est à dire les ajouter à un panier pour pouvoir ensuite les payer en validant leurs commandes
 
 ## Boulange est une application web qui doit permettre de :
-* [Afficher tous les ordinateurs proposés](https://github.com/Leykh/boulange/wiki/Afficher-ordinateurs)
+* [Afficher tous les ordinateurs proposés](https://github.com/Leykh/boulange/wiki/Catalogue)
 * [Créer](https://github.com/Leykh/boulange/wiki/Cr%C3%A9er-ordinateur), [afficher, mettre à jour et supprimer un ordinateur](https://github.com/Leykh/boulange/wiki/Admin-page)
 * [Commander des ordinateurs](https://github.com/Leykh/boulange/wiki/Commande)
 * Afficher des actualités « à la une »

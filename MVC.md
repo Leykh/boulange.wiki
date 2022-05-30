@@ -12,5 +12,6 @@ Partie visible d'une interface graphique. La vue se sert du modèle, et peut êt
 Module qui traite les actions de l'utilisateur, modifie les données du modèle et de la vue.
 
 ## Schéma
-![mvc](https://user-images.githubusercontent.com/80408227/170558462-5d16782c-b8f4-4c68-821c-13a48785a557.png)
+![mvc](https://user-images.githubusercontent.com/80408227/170991415-ffdc3715-fd6c-47c3-942e-5dd2225aad7d.jpg)
+
 

@@ -16,8 +16,16 @@ Fonctions et fichiers créer :
 * Index créer , qui appelle dans la vue la page acceuil;
 * Création du fichier acceuil, qui ensuite appelle le template (le menu de boulange)
 
-![image](https://user-images.githubusercontent.com/80408227/172001266-233c95df-8e90-478e-8165-c4d45c46c3d4.png)
-
 Ce qui donnera dans le site boulange :
 
 ![image](https://user-images.githubusercontent.com/80408227/172001203-76392905-281a-4120-b6da-60f95f9f8c65.png)
+
+### Sprint 2
+![image](https://user-images.githubusercontent.com/80408227/172001642-9f387d6f-5cae-41fd-a5b6-49dc876682d4.png)
+
+* Création de la bd boulange dans phpMyAdmin;
+* Création d'une fonction sql pour initialiser la base de donnée;
+* Création d'une fonction sql lireOrdiBd() pour récupérer tous les ordis de la bd;
+* Création de la fonction afficherOrdis() qui appellera la fonction lireOrdiBd(), puis qui affichera la vue afficherOrdis;
+* Création d'une fonction sql afficherOrdi() pour récupérer un seul ordinateur à partir de son ID;
+* Création de la fonction afficherOrdi(id) dans le controlleur qui appellera la fonction lireOrdiBd(id), puis qui affichera la vue afficherOrdi;

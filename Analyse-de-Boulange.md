@@ -50,7 +50,7 @@ Fonctions créer :
 * Appel des fonctions supprimerOrdi($id) et  modifiervalidationOrdi() dans l'index, en utilisant le $_GET pour récupérer les champs qui nous intéressent, puis appelle des pages de la vue;
 * Création des pages appellées par l'index dans la vue
 
-###Sprint 4
+### Sprint 4
 
 ![image](https://user-images.githubusercontent.com/80408227/172004411-1c618654-1bf4-4c45-bfe6-5d528bb73a0f.png)
 
@@ -77,7 +77,7 @@ Fonctions créer :
 * Création du panier d'un utilisateur, une liste d'ordi qui lui sera attribué via son ID de session : ajouterOrdiPanier(idOrdi)
 * Ajout dans l'index les actions lire (qui appelle la fonction afficherOrdi(id)) et addpanier (qui appelle ajouterOrdiPanier(id);
 
-###Sprint 6
+### Sprint 6
 
 ![image](https://user-images.githubusercontent.com/80408227/172006921-142c4b55-81a8-47d1-a8fc-fd34a79a07a3.png)
 
@@ -85,4 +85,7 @@ Ce sprint concernera la page Commande, et finalisera le panier de commande
 
 Fonctions créer : 
 
-* Ajout de 
+* Ajout de la page afficherCommande et afficherCommandeVide dans la vue;
+* Ajout de la fonction afficherCommande() qui affichera chaque ordinateur présent dans la liste du panier de l'utilisateur;
+* Ajout de la fonction supprimerCommande() qui réinitialisera la liste d'ordinateur du panier de commande à zéro;
+* Ajout de l'appel de ces fonctions dans l'index;

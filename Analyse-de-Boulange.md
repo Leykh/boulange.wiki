@@ -15,7 +15,9 @@ Fonctions et fichiers créer :
 * afficherAcceuil() créer dans le controleur;
 * Index créer , qui appelle dans la vue la page acceuil;
 * Création du fichier acceuil, qui ensuite appelle le template (le menu de boulange)
+
 ![image](https://user-images.githubusercontent.com/80408227/172001266-233c95df-8e90-478e-8165-c4d45c46c3d4.png)
 
 Ce qui donnera dans le site boulange :
+
 ![image](https://user-images.githubusercontent.com/80408227/172001203-76392905-281a-4120-b6da-60f95f9f8c65.png)

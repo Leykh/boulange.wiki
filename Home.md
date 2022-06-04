@@ -13,8 +13,7 @@ Boulange est un projet d'apllication web qui permet la gestion et la commande d'
 * Github, que j'ai utilisé pour la gestion de version, ainsi que pour son [board de suivi de projet](https://github.com/Leykh/boulange/projects/1)
 * La méthode [Agile Scrum](https://github.com/Leykh/boulange/wiki/Agile-Scrum)
 
-
-##Déroulement du projet
+## Déroulement du projet
 
 Un récapitulatif Sprint par Sprint peut être trouvé [ici](https://github.com/Leykh/boulange/wiki/Analyse-de-Boulange), avec toutes les fonctions créer pour chaque cards de chaque itération.
 

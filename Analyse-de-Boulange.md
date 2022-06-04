@@ -10,7 +10,7 @@ Le projet a été séparer en plusieurs itérations, qui ont été elles mêmes 
 
 Initialisation de l'index et de la structure générale du projet, selon le [MVC](https://github.com/Leykh/boulange/wiki/MVC).
 
-Fonctions et fichiers créer : 
+Fonctions créer : 
 * Contrôleur créer;
 * afficherAcceuil() créer dans le controleur;
 * Index créer , qui appelle dans la vue la page acceuil;
@@ -22,6 +22,8 @@ Ce qui donnera dans le site boulange :
 
 ### Sprint 2
 ![image](https://user-images.githubusercontent.com/80408227/172001642-9f387d6f-5cae-41fd-a5b6-49dc876682d4.png)
+
+Fonctions créer : 
 
 * Création de la bd boulange dans phpMyAdmin;
 * Création d'une fonction sql pour initialiser la base de donnée;

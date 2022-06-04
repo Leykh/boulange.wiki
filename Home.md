@@ -9,13 +9,15 @@ Boulange est un projet d'apllication web qui permet la gestion et la commande d'
 * [Commander des ordinateurs](https://github.com/Leykh/boulange/wiki/Commande)
 * Afficher des actualités « à la une »
 
-## Les outils utilisés pour ce projet
-* Github, que j'ai utilisé pour la gestion de version, ainsi que pour son [board de suivi de projet](https://github.com/Leykh/boulange/projects/1)
-* La méthode [Agile Scrum](https://github.com/Leykh/boulange/wiki/Agile-Scrum)
-
 ## Déroulement du projet
 
 Un récapitulatif Sprint par Sprint peut être trouvé [ici](https://github.com/Leykh/boulange/wiki/Analyse-de-Boulange), avec toutes les fonctions créer pour chaque cards de chaque itération.
+
+De même, il est possible de consulter [ici](https://github.com/Leykh/boulange/projects/1) mon board de gestion de projet.
+
+## Les outils utilisés pour ce projet
+* Github, que j'ai utilisé pour la gestion de version, ainsi que pour son [board de suivi de projet](https://github.com/Leykh/boulange/projects/1)
+* La méthode [Agile Scrum](https://github.com/Leykh/boulange/wiki/Agile-Scrum)
 
 ## Conception générale du projet
 Le projet est réalisé en php, avec comme architecture logiciel le modèle [MVC](https://github.com/Leykh/boulange/wiki/MVC), le html est utilisé pour la présentation des pages. La base de donnée quant à elle est géré via PHPMyadmin.
